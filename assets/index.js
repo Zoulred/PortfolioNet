@@ -16434,7 +16434,7 @@ const Lo = [{
     location: "Pangasinan, PH",
     github: "https://github.com/Zoulred",
     linkedin: "https://www.linkedin.com/in/iglesia/",
-    rerouted: "https://www.rerouted.gg/"
+    techdesk: "https://techdesk-mocha.vercel.app/"
 }
   , wh = [{
     id: "ip-location-tracker",
@@ -16494,30 +16494,30 @@ const Lo = [{
     decision: "Authenticated routes protect signed-in screens, and a connectivity check shows an offline screen with a retry action when Supabase cannot be reached. The app uses a publishable/anon key; a service-role key must never be embedded in the client.",
     note: "Requires a configured Supabase project, database row-level security policies, and a device-images storage bucket."
 }, {
-    id: "rerouted",
+    id: "techdesk",
     number: "03",
-    title: "ReRouted",
-    category: "Networking · Founder",
-    description: "The network optimization business I started from scratch, originally launched as Swuabs Optimizations. I built it around hands-on TCP/IP and Windows network tuning, then grew it into a product-backed brand.",
-    stack: ["TCP/IP tuning", "Windows networking", "Latency troubleshooting", "Customer support"],
-    scope: "Founder · now Legacy Founder",
+    title: "TechDesk",
+    category: "IT support · Helpdesk application",
+    description: "An offline, browser-only IT support and helpdesk management portfolio application with demo roles, service records, and local data management.",
+    stack: ["HTML5", "CSS3", "ES6 JavaScript", "SQLite / SQL.js", "IndexedDB", "Chart.js"],
+    scope: "Personal project · Offline browser app",
     galleryLayout: "stack",
     gallery: [{
-        src: "/assets/Images/project1.png",
+        src: "/assets/Images/pro33.png",
         width: 1400,
         height: 562,
-        alt: "ReRouted homepage: lower ping, smarter routes, with a map comparing the default route to the optimized path"
+        alt: "TechDesk IT support and helpdesk dashboard"
     }, {
-        src: "/assets/Images/project1.png",
+        src: "/assets/Images/pro3.png",
         width: 1400,
         height: 511,
-        alt: "ReRouted locations map showing proxy servers worldwide with live latency"
+        alt: "TechDesk local helpdesk management interface"
     }],
-    problem: "Players blamed lag on their ISP, but the cause was often the local machine: adapter settings, TCP/IP stack defaults, or background traffic. Fixing it meant separating local issues from problems on the network path.",
-    approach: "I started by tuning Windows networking and TCP/IP settings for individual clients and troubleshooting their connections directly. That service work shaped the tooling and the product ReRouted offers today.",
-    decision: "Once the business could run without me, I stepped away from day-to-day operations. I keep the Legacy Founder title as the person who started it.",
-    note: "Source code is private. Screenshots are from the live site; current product scope and availability are maintained by the ReRouted team.",
-    link: yl.rerouted
+    problem: "IT support teams need a simple way to organize users, tickets, assets, and local operational data without relying on a network service.",
+    approach: "TechDesk uses HTML5, CSS3, ES6 JavaScript, SQL.js with IndexedDB persistence, Chart.js, Lucide Icons, and SweetAlert2. It provides administrator, technician, and employee demo accounts for exploring helpdesk workflows entirely in the browser.",
+    decision: "All records stay local in the browser. SQL.js data is persisted through IndexedDB, and the app includes database backup management so demo records and user data can be exported and restored.",
+    note: "Browser role checks are demonstration controls, not production authentication or authorization. Seeded records are clearly marked as demo data.",
+    link: yl.techdesk
 }]
   , Bh = [{
     icon: "network",
@@ -16950,12 +16950,12 @@ function zv({type: f}) {
         })]
     }) : o.jsxs("div", {
         className: "project-visual network-visual",
-        "aria-label": "ReRouted overview: Windows network tuning and specialized proxy routing",
+        "aria-label": "TechDesk overview: offline IT support and helpdesk management",
         role: "img",
         children: [o.jsxs("div", {
             className: "visual-toolbar",
             children: [o.jsx("span", {
-                children: "rerouted / network tools"
+                children: "techdesk / helpdesk"
             }), o.jsx(yv, {})]
         }), o.jsxs("div", {
             className: "network-path",
@@ -16968,7 +16968,7 @@ function zv({type: f}) {
             }), o.jsxs("div", {
                 className: "network-hub",
                 children: [o.jsx(ov, {}), o.jsx("span", {
-                    children: "ReRouted"
+                    children: "TechDesk"
                 })]
             }), o.jsx("span", {
                 className: "network-line"
@@ -16979,11 +16979,11 @@ function zv({type: f}) {
             })]
         }), o.jsx("p", {
             className: "network-label",
-            children: "Windows tuning & network routing"
+            children: "Offline IT support & helpdesk tools"
         }), o.jsxs("div", {
             className: "visual-caption",
             children: ["Product overview ", o.jsx("span", {
-                children: "Legacy Founder"
+                children: "Personal project"
             })]
         })]
     })
