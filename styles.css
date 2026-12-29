@@ -618,7 +618,7 @@ img { display: block; max-width: 100%; }
 
 .project-gallery.is-stacked { grid-template-columns: 1fr; }
 
-.project-assetttracker .project-gallery.is-slider {
+.project-inventra .project-gallery.is-slider {
   display: flex;
   grid-template-columns: none;
   overflow-x: auto;
@@ -629,7 +629,7 @@ img { display: block; max-width: 100%; }
   -webkit-overflow-scrolling: touch;
 }
 
-.project-assetttracker .project-gallery.is-slider a {
+.project-inventra .project-gallery.is-slider a {
   flex: 0 0 calc((100% - 24px) / 3);
   min-width: 0;
   scroll-snap-align: start;
@@ -1164,7 +1164,7 @@ img { display: block; max-width: 100%; }
   .skills-grid { grid-template-columns: 1fr; gap: 14px; }
   .project-gallery { grid-template-columns: repeat(2, 1fr); }
   .project-gallery.is-stacked { grid-template-columns: 1fr; }
-  .project-assetttracker .project-gallery.is-slider a { flex-basis: 78%; }
+  .project-inventra .project-gallery.is-slider a { flex-basis: 78%; }
 
   .email-group { width: 100%; column-gap: 8px; }
   .email-link { font-size: 1rem; gap: 6px; }
@@ -1177,7 +1177,7 @@ img { display: block; max-width: 100%; }
 @media (max-width: 420px) {
   .skills-grid { grid-template-columns: 1fr; }
   .project-gallery { grid-template-columns: 1fr; }
-  .project-assetttracker .project-gallery.is-slider a { flex-basis: 86%; }
+  .project-inventra .project-gallery.is-slider a { flex-basis: 86%; }
   .cred-list li { flex-direction: column; gap: 6px; align-items: flex-start; }
   .hero-actions { gap: 10px; }
   .hero-actions .button { width: 100%; }

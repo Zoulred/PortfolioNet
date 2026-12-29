@@ -2090,7 +2090,7 @@ h2,.about-section h2,.contact-section h2 {
     border-radius: 8px
 }
 
-.project-assetttracker .project-gallery.is-slider {
+.project-inventra .project-gallery.is-slider {
     display: flex;
     grid-template-columns: none;
     overflow-x: auto;
@@ -2101,23 +2101,23 @@ h2,.about-section h2,.contact-section h2 {
     -webkit-overflow-scrolling: touch
 }
 
-.project-assetttracker .project-gallery.is-slider a,
-.project-assetttracker .project-gallery.is-slider button {
+.project-inventra .project-gallery.is-slider a,
+.project-inventra .project-gallery.is-slider button {
     flex: 0 0 calc((100% - 24px)/3);
     min-width: 0;
     scroll-snap-align: start
 }
 
 @media(max-width: 759px) {
-    .project-assetttracker .project-gallery.is-slider a,
-    .project-assetttracker .project-gallery.is-slider button {
+    .project-inventra .project-gallery.is-slider a,
+    .project-inventra .project-gallery.is-slider button {
         flex-basis: 78%
     }
 }
 
 @media(max-width: 420px) {
-    .project-assetttracker .project-gallery.is-slider a,
-    .project-assetttracker .project-gallery.is-slider button {
+    .project-inventra .project-gallery.is-slider a,
+    .project-inventra .project-gallery.is-slider button {
         flex-basis: 86%
     }
 }

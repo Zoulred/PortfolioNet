@@ -16455,9 +16455,9 @@ const Lo = [{
     decision: "Browser location requires visitor permission. Facebook Login and EmailJS reporting are optional integrations and should only be enabled with a clear privacy notice and user consent.",
     note: "Use only for lawful self-diagnostics or with informed visitor consent. External location services require an internet connection."
 }, {
-    id: "assetttracker",
+    id: "inventra",
     number: "02",
-    title: "AssettTracker",
+    title: "Inventra",
     category: "Flutter app · IT asset management",
     description: "A Flutter application for managing an organization's IT equipment and maintenance records, backed by Supabase authentication, inventory data, maintenance data, and device images.",
     stack: ["Flutter", "Dart", "Supabase", "Supabase Storage", "PDF reports"],
@@ -16467,30 +16467,30 @@ const Lo = [{
         src: "/assets/Images/a1.jpg",
         width: 1220,
         height: 2619,
-        alt: "Assetttracker dashboard with device status counts and recent devices"
+        alt: "Inventra dashboard with device status counts and recent devices"
     }, {
         src: "/assets/Images/a2.jpg",
         width: 1220,
         height: 2621,
-        alt: "Assetttracker reports with date filters and device charts"
+        alt: "Inventra reports with date filters and device charts"
     }, {
         src: "/assets/Images/a3.jpg",
         width: 1220,
         height: 2617,
-        alt: "Assetttracker QR scan result for an asset"
+        alt: "Inventra QR scan result for an asset"
     }, {
         src: "/assets/Images/a4.jpg",
         width: 1220,
         height: 2623,
-        alt: "Assetttracker device details with a QR code"
+        alt: "Inventra device details with a QR code"
     }, {
         src: "/assets/Images/a5.jpg",
         width: 1220,
         height: 2609,
-        alt: "Assetttracker searchable device inventory"
+        alt: "Inventra searchable device inventory"
     }],
     problem: "Organizations need a reliable way to track IT equipment, device condition, and maintenance history while keeping records and reports easy to find.",
-    approach: "Assetttracker uses Supabase for authentication, inventory and maintenance data, and device-image storage. It includes a dashboard, searchable and filterable device records, QR-code lookup, maintenance logs, profile settings, and date-filtered PDF reports that can be exported or printed.",
+    approach: "Inventra uses Supabase for authentication, inventory and maintenance data, and device-image storage. It includes a dashboard, searchable and filterable device records, QR-code lookup, maintenance logs, profile settings, and date-filtered PDF reports that can be exported or printed.",
     decision: "Authenticated routes protect signed-in screens, and a connectivity check shows an offline screen with a retry action when Supabase cannot be reached. The app uses a publishable/anon key; a service-role key must never be embedded in the client.",
     note: "Requires a configured Supabase project, database row-level security policies, and a device-images storage bucket."
 }, {
