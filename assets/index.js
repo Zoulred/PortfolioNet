@@ -16469,7 +16469,7 @@ const Lo = [{
         height: 2619,
         alt: "Inventra dashboard with device status counts and recent devices"
     }, {
-        src: "/assets/Images/inv1.png",
+        src: "/assets/Images/inv1.",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 1"
