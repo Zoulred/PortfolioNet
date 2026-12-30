@@ -16469,42 +16469,42 @@ const Lo = [{
         height: 2619,
         alt: "Inventra dashboard with device status counts and recent devices"
     }, {
-        src: "/assets/Images/inv1.",
+        src: "/assets/Images/inv1.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 1"
     }, {
-        src: "/assets/Images/inv2.png",
+        src: "/assets/Images/inv2.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 2"
     }, {
-        src: "/assets/Images/inv3.png",
+        src: "/assets/Images/inv3.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 3"
     }, {
-        src: "/assets/Images/inv4.png",
+        src: "/assets/Images/inv4.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 4"
     }, {
-        src: "/assets/Images/inv5.png",
+        src: "/assets/Images/inv5.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 5"
     }, {
-        src: "/assets/Images/inv6.png",
+        src: "/assets/Images/inv6.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 6"
     }, {
-        src: "/assets/Images/inv7.png",
+        src: "/assets/Images/inv7.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 7"
     }, {
-        src: "/assets/Images/inv8.png",
+        src: "/assets/Images/inv8.jpg",
         width: 1220,
         height: 2619,
         alt: "Inventra screenshot 8"
