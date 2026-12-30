@@ -16469,25 +16469,45 @@ const Lo = [{
         height: 2619,
         alt: "Inventra dashboard with device status counts and recent devices"
     }, {
-        src: "/assets/Images/a2.jpg",
+        src: "/assets/Images/inv1.png",
         width: 1220,
-        height: 2621,
-        alt: "Inventra reports with date filters and device charts"
+        height: 2619,
+        alt: "Inventra screenshot 1"
     }, {
-        src: "/assets/Images/a3.jpg",
+        src: "/assets/Images/inv2.png",
         width: 1220,
-        height: 2617,
-        alt: "Inventra QR scan result for an asset"
+        height: 2619,
+        alt: "Inventra screenshot 2"
     }, {
-        src: "/assets/Images/a4.jpg",
+        src: "/assets/Images/inv3.png",
         width: 1220,
-        height: 2623,
-        alt: "Inventra device details with a QR code"
+        height: 2619,
+        alt: "Inventra screenshot 3"
     }, {
-        src: "/assets/Images/a5.jpg",
+        src: "/assets/Images/inv4.png",
         width: 1220,
-        height: 2609,
-        alt: "Inventra searchable device inventory"
+        height: 2619,
+        alt: "Inventra screenshot 4"
+    }, {
+        src: "/assets/Images/inv5.png",
+        width: 1220,
+        height: 2619,
+        alt: "Inventra screenshot 5"
+    }, {
+        src: "/assets/Images/inv6.png",
+        width: 1220,
+        height: 2619,
+        alt: "Inventra screenshot 6"
+    }, {
+        src: "/assets/Images/inv7.png",
+        width: 1220,
+        height: 2619,
+        alt: "Inventra screenshot 7"
+    }, {
+        src: "/assets/Images/inv8.png",
+        width: 1220,
+        height: 2619,
+        alt: "Inventra screenshot 8"
     }],
     problem: "Organizations need a secure way to manage IT equipment and support operations, while giving employees a clear way to report issues, request help, and follow progress.",
     approach: "Admins can manage employee accounts, inventory, assignments, maintenance, support tickets, and equipment requests. Employees can view their assigned devices, report issues with attachments, request equipment or maintenance, and track responses. The app also includes QR lookup, notifications, activity history, inventory reports, and PDF export or printing. Supabase provides authentication, database access, and private image storage.",
