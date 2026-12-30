@@ -16459,7 +16459,7 @@ const Lo = [{
     number: "02",
     title: "Inventra",
     category: "Flutter app · IT asset management",
-    description: "A Flutter application for managing an organization's IT equipment and maintenance records, backed by Supabase authentication, inventory data, maintenance data, and device images.",
+    description: "A Flutter app for IT asset inventory and support operations. Admins manage employees, devices, assignments, maintenance, reports, and support requests; employees can view assigned devices, report issues, request equipment or maintenance, and track responses.",
     stack: ["Flutter", "Dart", "Supabase", "Supabase Storage", "PDF reports"],
     scope: "Personal project · Android",
     galleryLayout: "slider",
@@ -16489,10 +16489,10 @@ const Lo = [{
         height: 2609,
         alt: "Inventra searchable device inventory"
     }],
-    problem: "Organizations need a reliable way to track IT equipment, device condition, and maintenance history while keeping records and reports easy to find.",
-    approach: "Inventra uses Supabase for authentication, inventory and maintenance data, and device-image storage. It includes a dashboard, searchable and filterable device records, QR-code lookup, maintenance logs, profile settings, and date-filtered PDF reports that can be exported or printed.",
-    decision: "Authenticated routes protect signed-in screens, and a connectivity check shows an offline screen with a retry action when Supabase cannot be reached. The app uses a publishable/anon key; a service-role key must never be embedded in the client.",
-    note: "Requires a configured Supabase project, database row-level security policies, and a device-images storage bucket."
+    problem: "Organizations need a secure way to manage IT equipment and support operations, while giving employees a clear way to report issues, request help, and follow progress.",
+    approach: "Admins can manage employee accounts, inventory, assignments, maintenance, support tickets, and equipment requests. Employees can view their assigned devices, report issues with attachments, request equipment or maintenance, and track responses. The app also includes QR lookup, notifications, activity history, inventory reports, and PDF export or printing. Supabase provides authentication, database access, and private image storage.",
+    decision: "Navigation checks are backed by Supabase row-level security, database triggers, and protected RPCs. New accounts default to Employee, and only an active Admin can manage account roles. The app also shows a retry screen when Supabase is unreachable.",
+    note: "Requires Supabase migrations and first-Admin setup. The Flutter client uses only a publishable/anon key; never embed a service-role key. Sign out before leaving a shared device."
 }, {
     id: "techdesk",
     number: "03",
